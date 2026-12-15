@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G364PWYVJK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-G364PWYVJK');
+  </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Listen to It's Gonna Be a Problem</title>
@@ -194,6 +202,22 @@
     <div class="guide-box">
       <h2 class="section-title" style="font-size:2rem;">Want a launch reminder?</h2>
       <p>There is no mailing list running yet. Email <a class="mail-link" href="mailto:hello@itsgonnabeaproblem.com?subject=Launch%20updates">hello@itsgonnabeaproblem.com</a> with the subject "Launch updates" if you want a note when the drop is close.</p>
+      <!-- EMAIL SIGNUP, INACTIVE (added Dec 15, 2026 on branch draft/ga4-signup-2026-12-15).
+           Turn on only after Kendra creates the Google Form and a privacy page is live:
+           1) replace FORM_PUBLIC_ID with the id from the form's share link (the long id after /forms/d/e/),
+           2) replace FIELD_ID with the email question's entry number,
+           3) delete this comment's first and last lines so the form shows, and update the sentence above it.
+      <form class="signup-form" action="https://docs.google.com/forms/d/e/FORM_PUBLIC_ID/formResponse" method="post" target="igbap-signup-frame-listen" onsubmit="this.classList.add('is-sent')">
+        <label class="signup-label" for="signup-email-listen">Get launch updates</label>
+        <div class="signup-row">
+          <input class="signup-input" id="signup-email-listen" type="email" name="entry.FIELD_ID" required autocomplete="email" inputmode="email" placeholder="you@example.com" />
+          <button class="btn signup-btn" type="submit">Sign me up</button>
+        </div>
+        <p class="signup-fine">Launch news and new episodes only. No spam. Unsubscribe anytime.</p>
+        <p class="signup-thanks" role="status">You're on the list, babe. See you Tuesday, January 5, 2027.</p>
+      </form>
+      <iframe class="signup-frame" name="igbap-signup-frame-listen" title="Signup response" hidden></iframe>
+      END EMAIL SIGNUP -->
     </div>
   </div>
 </section>

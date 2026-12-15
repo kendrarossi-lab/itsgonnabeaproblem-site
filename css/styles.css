@@ -1096,3 +1096,82 @@ a.ep-card:hover {
 @media (max-width: 860px) {
   .yt-embed__frame { aspect-ratio: auto; min-height: 12rem; }
 }
+
+/* Email signup (Dec 15, 2026). Markup is commented out in index.html and listen/index.html until the Google Form exists. */
+.signup-form {
+  margin-top: 1.25rem;
+  max-width: 34rem;
+  background: var(--bg-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.signup-label {
+  display: block;
+  font-family: var(--font-label);
+  letter-spacing: 0.08em;
+  font-size: 1.35rem;
+  color: var(--pink);
+  margin-bottom: 0.6rem;
+}
+
+.signup-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.signup-input {
+  flex: 1 1 14rem;
+  min-width: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.7rem 1.1rem;
+}
+
+.signup-input::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+.signup-input:focus {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+  border-color: var(--pink);
+}
+
+.signup-btn {
+  border: 0;
+  cursor: pointer;
+}
+
+.signup-fine {
+  margin: 0.7rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.signup-thanks {
+  display: none;
+  margin: 0;
+  font-family: var(--font-label);
+  letter-spacing: 0.06em;
+  font-size: 1.3rem;
+  color: var(--cyan);
+}
+
+.signup-form.is-sent .signup-row,
+.signup-form.is-sent .signup-fine,
+.signup-form.is-sent .signup-label {
+  display: none;
+}
+
+.signup-form.is-sent .signup-thanks {
+  display: block;
+}
