@@ -1175,3 +1175,49 @@ a.ep-card:hover {
 .signup-form.is-sent .signup-thanks {
   display: block;
 }
+
+/* More from Kendra Jade cross-link band (staged Dec 18, 2026, draft branch) */
+.more-from {
+  margin-top: 1.8rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.4rem;
+}
+
+.more-from h2 {
+  margin: 0;
+  font-family: var(--font-script);
+  font-size: 1.5rem;
+  letter-spacing: 0;
+  color: var(--cyan);
+  font-weight: 400;
+}
+
+.more-from__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.6rem;
+}
+
+.more-from__links a {
+  display: inline-block;
+  padding: 0.3rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--pink-dim);
+  color: var(--text);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.more-from__links a:hover,
+.more-from__links a:focus-visible {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
