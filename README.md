@@ -14,7 +14,7 @@ Then visit http://127.0.0.1:8080/
 
 ## Pages
 
-- `/` Home: cover, official pinstripe title card, show pitch, launch date (Tuesday, December 1, 2026), placeholder listen buttons, Season 1 launch episodes (trailer plus Episodes 1 to 3), story CTA, socials, FAQ teaser, launch-reminder mailto
+- `/` Home: cover, official pinstripe title card, show pitch, launch status (coming soon), placeholder listen buttons, Season 1 launch episodes (trailer plus Episodes 1 to 3), story CTA, socials, FAQ teaser, launch-reminder mailto
 - `/episodes/` Season 1 launch archive (trailer plus Episodes 1 to 3)
 - `/episodes/trailer/`
 - `/episodes/dating-standards-why-im-done-being-easy/`
@@ -24,13 +24,13 @@ Then visit http://127.0.0.1:8080/
 - `/stories/` mailto stories@ plus what-to-send guide and privacy promise
 - `/contact/` hello@, booking@, stories@, socials, launch-reminder mailto
 - `/shop/` Show merch coming soon (no products or prices yet)
-- `/listen/` Coming Dec 1 placeholders for Spotify, Apple Podcasts, Amazon Music, and YouTube, plus a YouTube embed placeholder and the official channel link
+- `/listen/` Coming soon placeholders for Spotify, Apple Podcasts, Amazon Music, and YouTube, plus a YouTube embed placeholder and the official channel link
 - `/faq/` Launch, listen, stories, and show FAQ
 - `/404.html` Custom not-found page pointing back to episodes and listen
 
 SEO includes unique titles and meta descriptions, Open Graph and Twitter cards, favicon and web manifest, WebSite, PodcastSeries, Person, and PodcastEpisode JSON-LD, FAQPage schema, sitemap.xml, robots.txt, and canonical URLs for https://itsgonnabeaproblem.com.
 
-Listen buttons are not live links until the show publishes on Tuesday, December 1, 2026. The Spotify show (id 3JfiJQ799cpEyo8e22Sl8A) is still unpublished. Do not add fake play buttons.
+Listen buttons are not live links until the show publishes (coming soon). The Spotify show (id 3JfiJQ799cpEyo8e22Sl8A) is still unpublished. Do not add fake play buttons.
 
 Styles: edit `css/styles.css`, then regenerate `css/styles.min.css` (the file pages actually load).
 
